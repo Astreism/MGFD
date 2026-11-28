@@ -1,0 +1,4 @@
+该目录下均为MGFD实验所涉及数据集
+其中，CRED与DetectRLX为迁移数据集，关于AI头的
+weibo20用于迁移虚假内容检测
+NLPCC_2025与weibo16各自用于增量学习
